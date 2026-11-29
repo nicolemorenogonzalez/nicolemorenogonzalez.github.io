@@ -15,8 +15,7 @@ export default function Bio() {
 			</p>
 			<p>
 				My research interests lie at the intersection of <strong>Human-Computer Interaction (HCI)</strong>,{' '}
-				<strong>Artificial Intelligence (AI)</strong>, <strong>Accessibility</strong>, and{' '}
-				<strong>Computer Science Education</strong>. Through developing tools to automate processes and
+				<strong>Artificial Intelligence (AI)</strong>, and <strong>Accessibility</strong>. Through developing tools to automate processes and
 				creating accessible educational experiences, I've found joy in designing straightforward,
 				user-friendly solutions that accommodate users with different needs.
 			</p>
