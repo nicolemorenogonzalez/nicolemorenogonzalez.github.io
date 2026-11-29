@@ -4,3 +4,4 @@
 export const codeLink = href => ({ href, label: 'View the code' });
 export const paperLink = href => ({ href, label: 'Read the paper' });
 export const posterLink = href => ({ href, label: 'See the Poster' });
+export const featureLink = href => ({ href, label: 'Explore the Feature' });

@@ -1,5 +1,5 @@
 // Projects shown on the Projects tab, in the order they appear. See components/Card.jsx for what each field does.
-import { codeLink, paperLink, posterLink } from './links.js';
+import { codeLink, featureLink, paperLink, posterLink } from './links.js';
 
 export const PROJECTS = [
 	{
@@ -24,7 +24,10 @@ export const PROJECTS = [
 		title: 'Scamper IDE Accessibility',
 		meta: 'Glimmer Research Lab',
 		summary: 'A screen reader- and keyboard-accessible Abstract Syntax Tree for a web-based Scheme IDE, built with ARIA, keyboard-navigation audits, and CodeMirror auto-indentation.',
-		links: [codeLink('https://github.com/jakerss2/scamperAccessibility.git')],
+		links: [
+			codeLink('https://github.com/jakerss2/scamperAccessibility.git'),
+			featureLink('https://slag-plt.github.io/scamper/4.11.0/'),
+		],
 	},
 	{
 		title: 'NBA Stats Comparison App',
