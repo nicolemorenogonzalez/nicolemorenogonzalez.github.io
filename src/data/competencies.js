@@ -16,7 +16,7 @@ import ADVANCED_ENGINEERING from './reflections/advanced/engineering.jsx';
 //   questions    the course's questions, as a list
 //   images       { file, label, alt, width, height } screenshots in public/competency-images, with
 //                width and height at half their pixel size since they are Retina screenshots
-//   answer       Nicky's written answer
+//   answer       Nicky's written answer, or a list of paragraphs when it has more than one
 //   references   the addresses cited in the answer as [1], [2], ...
 // competencies/Reflection.jsx shows them in that order.
 const REFLECTIONS = {

@@ -17,7 +17,7 @@ export default function Reflection({ description, questions = [], images = [], a
 					<img src={`./competency-images/${file}`} alt={alt} width={width} height={height} loading="lazy" />
 				</figure>
 			))}
-			<p>{answer}</p>
+			{[answer].flat().map((paragraph, i) => <p key={i}>{paragraph}</p>)}
 			{references.length > 0 && (
 				<ul className="reflection-references">
 					{references.map((href, i) => (
