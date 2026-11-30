@@ -24,5 +24,20 @@ main h1 { font-size: 2.6rem; text-align: center; margin-bottom: 1.5rem; }
 	border-radius: var(--radius);
 	background: var(--navy-tint);
 }
-.competency-box h2 { margin: 0; }
+.competency-box > * { margin: 0; }
+.competency-box > * + * { margin-top: 1rem; }
+.competency-box a { overflow-wrap: anywhere; }   /* long URLs wrap instead of scrolling sideways */
+
+/* A reflection: the course's questions, labeled screenshots, then the answer and references */
+.reflection-questions { padding-left: 1.25rem; }
+.reflection-image figcaption { color: var(--navy); font-weight: 700; margin-bottom: .35rem; }
+.reflection-image img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	border: 1px solid var(--navy-line);
+	border-radius: 6px;
+	background: var(--white);
+}
+.reflection-references { padding: 0; list-style: none; }
 @media (max-width: 760px) { main h1 { font-size: 2rem; } }
