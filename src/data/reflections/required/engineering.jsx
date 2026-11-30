@@ -1,6 +1,5 @@
-// Nicky's reflections for the Engineering competencies, copied from her CSC 324 reflections document.
-// Same fields as development.jsx; see competencies/Reflection.jsx for how they are shown.
-// (Quality is not written yet.)
+// Nicky's reflections for the required Engineering competencies, copied from her CSC 324 reflections
+// document. See data/competencies.js for what each field holds.
 
 export default {
 	'Infrastructure': {

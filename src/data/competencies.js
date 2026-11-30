@@ -1,12 +1,28 @@
 // The competencies offered on the Mastered Competencies page, based on the CSC 324 portfolio guidelines
 // (https://osera.cs.grinnell.edu/csc324/portfolios/).
-import DEVELOPMENT from './reflections/development.jsx';
-import VERIFICATION from './reflections/verification.jsx';
-import DESIGN from './reflections/design.jsx';
-import ENGINEERING from './reflections/engineering.jsx';
+import REQUIRED_DEVELOPMENT from './reflections/required/development.jsx';
+import REQUIRED_VERIFICATION from './reflections/required/verification.jsx';
+import REQUIRED_DESIGN from './reflections/required/design.jsx';
+import REQUIRED_ENGINEERING from './reflections/required/engineering.jsx';
+import ADVANCED_DEVELOPMENT from './reflections/advanced/development.jsx';
+import ADVANCED_VERIFICATION from './reflections/advanced/verification.jsx';
+import ADVANCED_DESIGN from './reflections/advanced/design.jsx';
+import ADVANCED_ENGINEERING from './reflections/advanced/engineering.jsx';
 
-// Each written reflection, by competency name (competencies without one show only their name)
-const REFLECTIONS = { ...DEVELOPMENT, ...VERIFICATION, ...DESIGN, ...ENGINEERING };
+// Each written reflection, by competency name (competencies without one show only their name).
+// The files are split like the reflections document: required, then advanced, each by course area.
+// A reflection can have:
+//   description  the course's description of the competency
+//   questions    the course's questions, as a list
+//   images       { file, label, alt, width, height } screenshots in public/competency-images, with
+//                width and height at half their pixel size since they are Retina screenshots
+//   answer       Nicky's written answer
+//   references   the addresses cited in the answer as [1], [2], ...
+// competencies/Reflection.jsx shows them in that order.
+const REFLECTIONS = {
+	...REQUIRED_DEVELOPMENT, ...REQUIRED_VERIFICATION, ...REQUIRED_DESIGN, ...REQUIRED_ENGINEERING,
+	...ADVANCED_DEVELOPMENT, ...ADVANCED_VERIFICATION, ...ADVANCED_DESIGN, ...ADVANCED_ENGINEERING,
+};
 
 // What the dropdown lists, in this order, labeled like "Process - Required"
 const LIST = [

@@ -1,6 +1,6 @@
-// Nicky's reflections for the Design competencies, copied from her CSC 324 reflections document.
-// Same fields as development.jsx; see competencies/Reflection.jsx for how they are shown.
-// (Evaluation and Accessible design are not written yet.)
+// Nicky's reflections for the required Design competencies, copied from her CSC 324 reflections
+// document. See data/competencies.js for what each field holds.
+// (Evaluation is not written yet.)
 
 // The course gives these three competencies the same description
 const ARTIFACTS = 'Identify relevant artifacts from the human-centered design process that address the following points.';

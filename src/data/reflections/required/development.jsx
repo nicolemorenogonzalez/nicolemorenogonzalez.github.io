@@ -1,8 +1,5 @@
-// Nicky's reflections for the Development competencies, copied from her CSC 324 reflections document.
-// Each has the course's description and questions, the screenshots (in public/competency-images, with
-// width and height at half their pixel size since they are Retina screenshots), the answer, and any
-// references. See competencies/Reflection.jsx for how they are shown.
-import ExternalLink from '../../components/ExternalLink.jsx';
+// Nicky's reflections for the required Development competencies, copied from her CSC 324 reflections
+// document. See data/competencies.js for what each field holds.
 
 export default {
 	'Medium-scale abstraction': {
@@ -78,23 +75,6 @@ export default {
 			it sends the request to Supabase with supabase-swift, Supabase answers with JSON, the service translate
 			it into Codable models (see translation in ss 2 and models in ss 3) and then send back to the screen to
 			display.
-		</>,
-	},
-
-	'Code Cleanliness': {
-		description: 'automate the process of ensuring code quality via linters and build hooks',
-		answer: <>
-			I integrated SwiftLint into the project to ensure code quality, with a settings file,
-			CodeBase/.swiftlint.yml. Before turning on the check, I fixed the problems already in the code with the
-			help of AI. I also created a CI that runs SwiftLint whenever a PR to main changes any Swift files, and
-			just for those files. Additionally, I created a second workflow that can be triggered manually to check
-			the entire project and identify remaining issues. I used Claude Code to help me write both workflows
-			and fix the linter errors. You can find SwiftLint at{' '}
-			<ExternalLink href="https://github.com/realm/SwiftLint">https://github.com/realm/SwiftLint</ExternalLink>{' '}
-			and our workflow at{' '}
-			<ExternalLink href="https://github.com/grinnell-csc324-fall-2026/UniCab/blob/main/.github/workflows/lint.yml">
-				https://github.com/grinnell-csc324-fall-2026/UniCab/blob/main/.github/workflows/lint.yml
-			</ExternalLink>
 		</>,
 	},
 };
