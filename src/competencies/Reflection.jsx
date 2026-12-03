@@ -1,8 +1,22 @@
 // One competency's reflection, in the same order as the reflections document: the course's description
-// and questions, then the screenshots with their labels, then the answer and any references.
+// and questions, then the screenshots with their labels, then the answer, any screenshots that come after
+// it, and any references.
 import ExternalLink from '../components/ExternalLink.jsx';
 
-export default function Reflection({ description, questions = [], images = [], answer, references = [] }) {
+// A labeled screenshot, like "SS 1", with an optional caption after the label
+function Screenshot({ file, label, caption, alt, width, height }) {
+	return (
+		<figure className="reflection-image">
+			<figcaption>
+				{label}
+				{caption && <>: <span className="reflection-caption">{caption}</span></>}
+			</figcaption>
+			<img src={`./competency-images/${file}`} alt={alt} width={width} height={height} loading="lazy" />
+		</figure>
+	);
+}
+
+export default function Reflection({ description, questions = [], images = [], answer, imagesAfter = [], references = [] }) {
 	return (
 		<>
 			{description && <p>{description}</p>}
@@ -11,13 +25,9 @@ export default function Reflection({ description, questions = [], images = [], a
 					{questions.map((question, i) => <li key={i}>{question}</li>)}
 				</ul>
 			)}
-			{images.map(({ file, label, alt, width, height }) => (
-				<figure key={file} className="reflection-image">
-					<figcaption>{label}</figcaption>
-					<img src={`./competency-images/${file}`} alt={alt} width={width} height={height} loading="lazy" />
-				</figure>
-			))}
+			{images.map(image => <Screenshot key={image.file} {...image} />)}
 			{[answer].flat().map((paragraph, i) => <p key={i}>{paragraph}</p>)}
+			{imagesAfter.map(image => <Screenshot key={image.file} {...image} />)}
 			{references.length > 0 && (
 				<ul className="reflection-references">
 					{references.map((href, i) => (

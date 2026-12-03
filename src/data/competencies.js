@@ -14,9 +14,11 @@ import ADVANCED_ENGINEERING from './reflections/advanced/engineering.jsx';
 // A reflection can have:
 //   description  the course's description of the competency
 //   questions    the course's questions, as a list
-//   images       { file, label, alt, width, height } screenshots in public/competency-images, with
-//                width and height at half their pixel size since they are Retina screenshots
+//   images       { file, label, caption, alt, width, height } screenshots in public/competency-images.
+//                caption is optional. width and height are the size to show it at, which is half the
+//                pixel size for Retina screenshots
 //   answer       Nicky's written answer, or a list of paragraphs when it has more than one
+//   imagesAfter  screenshots shown after the answer, in the same form as images
 //   references   the addresses cited in the answer as [1], [2], ...
 // competencies/Reflection.jsx shows them in that order.
 const REFLECTIONS = {
