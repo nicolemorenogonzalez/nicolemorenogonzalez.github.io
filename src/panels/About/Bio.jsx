@@ -6,7 +6,7 @@ import ContactLinks from './ContactLinks.jsx';
 export default function Bio() {
 	return (
 		<div className="bio">
-			<h2 className="greeting">Hi, I'm Nicky! <Decorative>👋</Decorative></h2>
+			<h2 className="greeting">Hi, I'm Nicky!</h2>
 			<p>
 				I'm a senior at <strong>Grinnell College</strong> majoring in Computer Science with a minor in
 				Statistics. I'm originally from Nicaragua <Decorative>🇳🇮</Decorative>. My research has been
