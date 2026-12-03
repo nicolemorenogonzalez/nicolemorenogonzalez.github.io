@@ -8,9 +8,9 @@
 	gap: .3rem;
 	padding: .1rem .6rem;
 	border-radius: 999px;
-	background: var(--navy-tint);
-	border: 1px solid var(--navy-line);
-	color: var(--navy);
+	background: var(--tint);
+	border: 1px solid var(--line);
+	color: var(--heading);
 	font-size: .8rem;
 	font-weight: 700;
 }

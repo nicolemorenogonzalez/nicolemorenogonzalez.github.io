@@ -8,17 +8,17 @@
 	justify-content: space-between;
 	gap: .5rem 1.5rem;
 	padding: .9rem 2rem;
-	background: var(--navy);
+	background: var(--bar);
 }
 .topbar { position: relative; }
 
 .brand {
-	color: var(--white);
+	color: var(--on-bar);
 	font-weight: 700;
 	font-size: 1.15rem;
 	text-decoration: none;
 }
-.brand:focus-visible { outline-color: var(--white); }
+.brand:focus-visible { outline-color: var(--on-bar); }
 
 /* ---------- Tabs ---------- */
 
@@ -27,31 +27,31 @@
 .tabs button,
 .tab-ghost {
 	font: inherit;
-	color: var(--white);
+	color: var(--on-bar);
 	background: transparent;
 	border: 0;
 	border-bottom: 3px solid transparent;
 	padding: .4rem .9rem;
 }
 .tabs button { cursor: pointer; }
-.tabs button:hover { border-bottom-color: var(--on-navy-hover); }
+.tabs button:hover { border-bottom-color: var(--on-bar-hover); }
 .tabs button[aria-selected="true"],
 .tab-ghost.is-active { font-weight: 700; }
-.tabs button[aria-selected="true"] { border-bottom-color: var(--white); }
-.tabs button:focus-visible { outline-color: var(--white); }
+.tabs button[aria-selected="true"] { border-bottom-color: var(--on-bar); }
+.tabs button:focus-visible { outline-color: var(--on-bar); }
 
 /* ---------- Menu button (only shown when the bar is collapsed) ---------- */
 
 .menu-toggle {
 	display: none;
-	color: var(--white);
+	color: var(--on-bar);
 	background: transparent;
 	border: 0;
 	padding: .35rem;
 	cursor: pointer;
 }
 .menu-toggle .icon { width: 1.7rem; height: 1.7rem; display: block; }
-.menu-toggle:focus-visible { outline-color: var(--white); }
+.menu-toggle:focus-visible { outline-color: var(--on-bar); }
 
 /* ---------- Collapsed bar ----------
    TopBar.jsx adds .compact whenever the tabs do not fit on one line.
@@ -63,9 +63,9 @@
 .topbar.compact > .menu-toggle { display: block; position: absolute; top: .55rem; right: .6rem; }
 .topbar.compact > nav { display: none; width: 100%; }
 .topbar.compact.menu-open > nav { display: block; }
-.topbar.compact nav .tabs { flex-direction: column; gap: 0; border-top: 1px solid var(--on-navy-border); }
-.topbar.compact nav .tabs button { text-align: center; padding: .7rem .9rem; border-bottom: 1px solid var(--on-navy-divider); }
-.topbar.compact nav .tabs button[aria-selected="true"] { background: var(--on-navy-active); }
+.topbar.compact nav .tabs { flex-direction: column; gap: 0; border-top: 1px solid var(--on-bar-border); }
+.topbar.compact nav .tabs button { text-align: center; padding: .7rem .9rem; border-bottom: 1px solid var(--on-bar-divider); }
+.topbar.compact nav .tabs button[aria-selected="true"] { background: var(--on-bar-active); }
 
 /* ---------- Invisible ruler ----------
    An unseen, full-size copy of the bar that is never collapsed. useCompactBar measures it

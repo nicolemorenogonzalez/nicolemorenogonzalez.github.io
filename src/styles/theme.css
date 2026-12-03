@@ -1,18 +1,25 @@
-/* Color palette and sizing tokens for the navy theme.
+/* Color palette and sizing tokens, named by what they are for.
    Change the look of the whole site here. */
 :root {
-	--navy:       #0b1f4b;
-	--navy-soft:  #24407a;
-	--navy-tint:  #eef2fa;
-	--navy-line:  #d3dcef;
-	--gray-tint:  #f1f2f4;
-	--text:       #1a2438;
-	--white:      #ffffff;
-	--radius:     14px;
+	--page:      #ffffff;   /* page background */
+	--surface:   #ffffff;   /* cards and form fields */
+	--tint:      #eef2fa;   /* light blue boxes and badges */
+	--gray-tint: #f1f2f4;   /* the Education box */
+	--line:      #d3dcef;   /* borders and dividers */
+	--text:      #1a2438;
+	--heading:   #0b1f4b;   /* headings, dates, labels */
+	--accent:    #24407a;   /* links, the line under card titles, focus rings */
 
-	/* White lines and highlights drawn on top of the navy top bar */
-	--on-navy-hover:   rgba(255, 255, 255, .5);
-	--on-navy-border:  rgba(255, 255, 255, .25);
-	--on-navy-divider: rgba(255, 255, 255, .15);
-	--on-navy-active:  rgba(255, 255, 255, .12);
+	--bar:          #0b1f4b;   /* the top bar */
+	--button:       #0b1f4b;   /* the contact buttons */
+	--button-hover: #24407a;
+	--on-bar:       #ffffff;   /* text and icons on the top bar and the buttons */
+
+	/* White lines and highlights drawn on top of the top bar */
+	--on-bar-hover:   rgba(255, 255, 255, .5);
+	--on-bar-border:  rgba(255, 255, 255, .25);
+	--on-bar-divider: rgba(255, 255, 255, .15);
+	--on-bar-active:  rgba(255, 255, 255, .12);
+
+	--radius: 14px;
 }

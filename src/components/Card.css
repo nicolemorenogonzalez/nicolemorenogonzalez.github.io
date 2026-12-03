@@ -4,15 +4,15 @@
 
 .card {
 	padding: 1.1rem 1.25rem;
-	border: 1px solid var(--navy-line);
-	border-top: 4px solid var(--navy);
+	border: 1px solid var(--line);
+	border-top: 4px solid var(--heading);
 	border-radius: var(--radius);
-	background: var(--white);
+	background: var(--surface);
 }
 .card > p:last-child { margin-bottom: 0; }
 
 /* Small line under the heading (role, venue, dates) */
-.meta { color: var(--navy-soft); font-size: .9rem; font-weight: 600; }
+.meta { color: var(--accent); font-size: .9rem; font-weight: 600; }
 
 /* Meta line with the Paper / Poster badges to its right */
 .meta-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; margin-bottom: .6rem; }
@@ -25,7 +25,7 @@
 .card-links a::after { content: " \2192"; content: " \2192" / ""; }
 
 /* Status text where the links would be, such as "In Progress..." (not a link, so no underline or arrow) */
-.card-status { color: var(--navy-soft); font-style: italic; font-weight: 600; }
+.card-status { color: var(--accent); font-style: italic; font-weight: 600; }
 
 /* Status text with a link beside it; the card's last paragraph rule does not reach inside the row */
 .status-row { align-items: baseline; }
