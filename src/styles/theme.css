@@ -10,8 +10,8 @@
 	--heading:   #0b1f4b;   /* headings, dates, labels */
 	--accent:    #24407a;   /* links, the line under card titles, focus rings */
 
-	--bar:          #0b1f4b;   /* the top bar */
-	--button:       #0b1f4b;   /* the contact buttons */
+	--bar:          #16306a;   /* the top bar, a little lighter than the headings' navy */
+	--button:       #16306a;   /* the contact buttons, matching the top bar */
 	--button-hover: #24407a;
 	--on-bar:       #ffffff;   /* text and icons on the top bar and the buttons */
 
