@@ -77,8 +77,9 @@
    These rules reach the real bar only (> and nav), never the invisible ruler below,
    because the ruler must always measure the full-size bar. */
 
-.topbar.compact { padding: .75rem 5.75rem; justify-content: center; text-align: center; }   /* room for both buttons */
-.topbar.compact > .brand { font-size: 1rem; }
+.topbar.compact { padding: .95rem 5.75rem; justify-content: flex-start; }   /* room for both buttons */
+/* The name reaches back to the left edge, lined up with the page below, so it fits on one line */
+.topbar.compact > .brand { font-size: 1rem; margin-left: -4.75rem; }
 .topbar.compact > .menu-toggle { display: block; position: absolute; top: .55rem; right: 2.95rem; }
 .topbar.compact > .theme-toggle { position: absolute; top: .72rem; right: .6rem; }
 .topbar.compact > nav { display: none; width: 100%; }
