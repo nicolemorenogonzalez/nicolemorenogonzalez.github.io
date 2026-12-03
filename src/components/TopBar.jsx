@@ -1,8 +1,10 @@
-// The navy top bar: site name, tab bar, and (when the tabs do not fit) a menu button.
+// The top bar: site name, tab bar, (when the tabs do not fit) a menu button, and the dark mode
+// switch in the top right corner.
 
 import { useRef, useState } from 'react';
 import Icon from './Icon.jsx';
 import TabList from './TabList.jsx';
+import ThemeToggle from './ThemeToggle.jsx';
 import useCompactBar from '../hooks/useCompactBar.js';
 import { SITE_NAME } from '../site.js';
 import './TopBar.css';
@@ -61,6 +63,8 @@ export default function TopBar({ tabs, activeId, onSelect }) {
 				/>
 			</nav>
 
+			<ThemeToggle />
+
 			{/* Invisible, never-collapsed copy of the bar that useCompactBar measures */}
 			<div className="topbar-ruler" aria-hidden="true">
 				<span className="brand">{SITE_NAME}</span>
@@ -69,6 +73,7 @@ export default function TopBar({ tabs, activeId, onSelect }) {
 						<span key={id} className={`tab-ghost${id === activeId ? ' is-active' : ''}`}>{label}</span>
 					))}
 				</div>
+				<span className="theme-toggle"><Icon name="moon" /></span>
 			</div>
 		</header>
 	);

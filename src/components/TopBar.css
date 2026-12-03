@@ -1,4 +1,5 @@
-/* Navy bar across the top: the site name, the tab bar, and the collapsed (menu button) layout. */
+/* The bar across the top: the site name, the tab bar, the dark mode switch, and the collapsed
+   (menu button) layout. */
 
 .topbar,
 .topbar-ruler {
@@ -11,6 +12,10 @@
 	background: var(--bar);
 }
 .topbar { position: relative; }
+
+/* The tabs and the dark mode switch sit together on the right */
+.topbar > nav,
+.topbar-ruler > .tabs { margin-left: auto; }
 
 .brand {
 	color: var(--on-bar);
@@ -53,14 +58,29 @@
 .menu-toggle .icon { width: 1.7rem; height: 1.7rem; display: block; }
 .menu-toggle:focus-visible { outline-color: var(--on-bar); }
 
+/* ---------- Dark mode switch (top right corner) ---------- */
+
+.theme-toggle {
+	color: var(--on-bar);
+	background: transparent;
+	border: 0;
+	border-radius: 8px;
+	padding: .35rem;
+	cursor: pointer;
+}
+.theme-toggle .icon { width: 1.35rem; height: 1.35rem; display: block; }
+.theme-toggle:hover { background: var(--on-bar-active); }
+.theme-toggle:focus-visible { outline-color: var(--on-bar); }
+
 /* ---------- Collapsed bar ----------
    TopBar.jsx adds .compact whenever the tabs do not fit on one line.
    These rules reach the real bar only (> and nav), never the invisible ruler below,
    because the ruler must always measure the full-size bar. */
 
-.topbar.compact { padding: .75rem 3.25rem; justify-content: center; text-align: center; }
+.topbar.compact { padding: .75rem 5.75rem; justify-content: center; text-align: center; }   /* room for both buttons */
 .topbar.compact > .brand { font-size: 1rem; }
-.topbar.compact > .menu-toggle { display: block; position: absolute; top: .55rem; right: .6rem; }
+.topbar.compact > .menu-toggle { display: block; position: absolute; top: .55rem; right: 2.95rem; }
+.topbar.compact > .theme-toggle { position: absolute; top: .72rem; right: .6rem; }
 .topbar.compact > nav { display: none; width: 100%; }
 .topbar.compact.menu-open > nav { display: block; }
 .topbar.compact nav .tabs { flex-direction: column; gap: 0; border-top: 1px solid var(--on-bar-border); }

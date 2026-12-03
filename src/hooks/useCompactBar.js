@@ -1,6 +1,6 @@
 // Decides whether the top bar should collapse into the menu button.
-// It collapses whenever the tabs do not fit on one line next to the site name,
-// and always on phone-sized screens, where the page layout is stacked anyway.
+// It collapses whenever the tabs and the dark mode switch do not fit on one line next to the
+// site name, and always on phone-sized screens, where the page layout is stacked anyway.
 
 import { useLayoutEffect, useState } from 'react';
 
@@ -17,7 +17,8 @@ export default function useCompactBar(barRef) {
 		const update = () => {
 			const ruler = bar.querySelector('.topbar-ruler');
 			const tabs = ruler.querySelector('.tabs');
-			const wrapped = tabs.offsetTop > ruler.querySelector('.brand').offsetTop + 8;
+			// The switch is last in the bar, so it is the first thing to drop to a second line
+			const wrapped = ruler.querySelector('.theme-toggle').offsetTop > ruler.querySelector('.brand').offsetTop + 8;
 			const overflowing = tabs.scrollWidth > tabs.clientWidth;
 			setCompact(phone.matches || wrapped || overflowing);
 		};

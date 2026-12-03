@@ -1,6 +1,10 @@
-/* Color palette and sizing tokens, named by what they are for.
-   Change the look of the whole site here. */
+/* Color palette and sizing tokens, named by what they are for, in a light (default) and a dark theme.
+   Change the look of the whole site here. The theme is chosen by data-theme on <html>
+   (see the script at the top of index.html and hooks/useTheme.js). In both themes, every text
+   color is 7:1 or more against every background it sits on. */
 :root {
+	color-scheme: light;   /* native controls (dropdowns, scrollbars) follow the theme */
+
 	--page:      #ffffff;   /* page background */
 	--surface:   #ffffff;   /* cards and form fields */
 	--tint:      #eef2fa;   /* light blue boxes and badges */
@@ -23,4 +27,22 @@
 
 	--scroll-shadow: color-mix(in srgb, #0b1f4b 12%, transparent);   /* edges of the News scroller */
 	--radius: 14px;
+}
+
+:root[data-theme="dark"] {
+	color-scheme: dark;
+
+	--page:      #0d1526;
+	--surface:   #131d33;
+	--tint:      #1a2744;
+	--gray-tint: #1a2131;
+	--line:      #2c3a5a;
+	--text:      #e2e8f3;
+	--heading:   #d6e2ff;
+	--accent:    #9fbaf2;
+
+	--button:       #29467f;
+	--button-hover: #34579a;
+
+	--scroll-shadow: rgba(0, 0, 0, .3);
 }
