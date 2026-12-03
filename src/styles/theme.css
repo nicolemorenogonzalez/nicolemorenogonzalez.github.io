@@ -21,5 +21,6 @@
 	--on-bar-divider: rgba(255, 255, 255, .15);
 	--on-bar-active:  rgba(255, 255, 255, .12);
 
+	--scroll-shadow: color-mix(in srgb, #0b1f4b 12%, transparent);   /* edges of the News scroller */
 	--radius: 14px;
 }

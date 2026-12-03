@@ -1,11 +1,7 @@
-/* News box on the About tab: a fixed-height box that scrolls, with cues that more is hidden. */
+/* News on the About tab: a fixed-height list that scrolls, with cues that more is hidden.
+   It sits right on the page, not in a box. */
 
-.news {
-	margin-top: 1.75rem;
-	padding: 1rem 1.25rem;
-	background: var(--tint);
-	border-radius: var(--radius);
-}
+.news { margin-top: 1.75rem; }
 
 .news-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .news-head h2 { font-size: 1.2rem; margin-bottom: .5rem; }
@@ -20,10 +16,10 @@
 	overflow-y: scroll;
 	padding-right: .5rem;
 	background:
-		linear-gradient(var(--tint) 30%, transparent) center top,
-		linear-gradient(transparent, var(--tint) 70%) center bottom,
-		radial-gradient(farthest-side at 50% 0, color-mix(in srgb, var(--heading) 30%, transparent), transparent) center top,
-		radial-gradient(farthest-side at 50% 100%, color-mix(in srgb, var(--heading) 30%, transparent), transparent) center bottom;
+		linear-gradient(var(--page) 30%, transparent) center top,
+		linear-gradient(transparent, var(--page) 70%) center bottom,
+		radial-gradient(farthest-side at 50% 0, var(--scroll-shadow), transparent) center top,
+		radial-gradient(farthest-side at 50% 100%, var(--scroll-shadow), transparent) center bottom;
 	background-repeat: no-repeat;
 	background-size: 100% 2.2rem, 100% 2.2rem, 100% .8rem, 100% .8rem;
 	background-attachment: local, local, scroll, scroll;

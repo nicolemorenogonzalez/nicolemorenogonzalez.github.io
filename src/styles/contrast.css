@@ -4,5 +4,5 @@
 @media (forced-colors: active) {
 	.tabs button[aria-selected="true"] { border-bottom-color: Highlight; }
 	.pill, .badge { border: 1px solid ButtonText; }
-	.card, .news, .education { border: 1px solid CanvasText; }
+	.card, .education { border: 1px solid CanvasText; }
 }
