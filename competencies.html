@@ -5,13 +5,8 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Nicky's Mastered Competencies in the Crafting of the UniCab Project</title>
 	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-	<script>
-		// Light or dark mode, set before the page draws so it never flashes the wrong colors: the
-		// visitor's saved choice (see src/hooks/useTheme.js), or else their device's setting
-		let theme = null;
-		try { theme = localStorage.getItem('theme'); } catch { /* storage blocked */ }
-		document.documentElement.dataset.theme = theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-	</script>
+	<!-- Light or dark mode, chosen before the page draws (see public/theme.js) -->
+	<script src="/theme.js"></script>
 </head>
 <body>
 	<!-- React renders the page into this element (see src/competencies.jsx) -->

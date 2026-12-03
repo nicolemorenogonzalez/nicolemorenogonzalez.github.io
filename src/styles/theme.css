@@ -1,6 +1,6 @@
 /* Color palette and sizing tokens, named by what they are for, in a light (default) and a dark theme.
    Change the look of the whole site here. The theme is chosen by data-theme on <html>
-   (see the script at the top of index.html and hooks/useTheme.js). In both themes, every text
+   (see public/theme.js and hooks/useTheme.js). In both themes, every text
    color is 7:1 or more against every background it sits on. */
 :root {
 	color-scheme: light;   /* native controls (dropdowns, scrollbars) follow the theme */
