@@ -35,9 +35,9 @@ export default {
 				on new tests at CodeBase/UniCab/tests/UITests/AccessibilityAuditUITests.swift to check involved
 				screens’ (Rider home, Ride Details, the Request a Seat panel and its confirmation) compatibility with
 				accessibility guidelines. The results from the first test run were issues around customizable text
-				size, figure sizes, color contrast and cut text (see ss 1 and 2). So then, I created a new branch
-				named accessibility containing those tests, and Claude corrected code based on the audit flags. The
-				fixes went into HomeComponents.swift, TimeLimitField.swift and RequestSeatSheet.swift. I re-ran the
+				size, figure sizes, color contrast (see example in ss 5) and cut text (see ss 1 and 2). So then, I
+				created a new branch named accessibility containing those tests, and Claude corrected code based on
+				the audit flags. The fixes went into HomeComponents.swift, TimeLimitField.swift and RequestSeatSheet.swift. I re-ran the
 				tests afterwards, and the audit showed a noticeable decrease in flags (57 to 47 at default text
 				size, 23 to 15 at large, see ss 1 and ss 3). Those that remain are because, reviewing them with
 				Claude (ss 2 and 4), they are mostly warnings or false alarms: 'nearly passed’ contrast warnings,
@@ -50,6 +50,13 @@ export default {
 				users regardless of their vision. Since this is embedded in the screens that everyone uses, I’d say
 				it also aligns with the Equitable use principle.
 			</>,
+		],
+		imagesAfter: [
+			{
+				file: 'accessible-design-5.png', label: 'SS 5', width: 584, height: 614,
+				caption: 'Before (left) and After (right) screen state of ‘Request Sent’ after fixing a ‘Contrast failed’ flag. The red box signals the text the audit flagged.',
+				alt: "Two iPhone screenshots of the Ride Details screen with the Your request has been sent panel open. Before: the panel is translucent gray and its line 'Lynn needs to accept it before it is confirmed. See it in Pending Requests.' is light gray, outlined by a red box. After: the panel is solid white and the same line is dark and easy to read.",
+			},
 		],
 	},
 };
