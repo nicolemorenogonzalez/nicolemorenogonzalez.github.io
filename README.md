@@ -1,6 +1,6 @@
 # Personal website
 
-My personal website: who I am, my research, experience, projects, and honors. I'm Nicky, a Computer Science student at Grinnell College interested in HCI, AI, accessibility, and CS education.
+Who I am, my research, experience, projects, and honors.
 
 ## What it is
 
@@ -8,11 +8,10 @@ A single-page site with tabs (About, Research, Experience, Projects, Honors) in 
 
 ## Accessibility
 
-Since accessibility is my research area, I built the site to follow WCAG 2.2 AA:
+I built the site to follow WCAG 2.2 AA:
 
-- Fully usable with a keyboard, including the tabs and the mobile menu
+- Usable with a keyboard
 - Labeled for screen readers, with decorative icons and emoji hidden from them
-- A skip link, visible focus rings, and strong color contrast
 - Works down to very small phone screens, and in Windows High Contrast mode
 
 ## Running it locally
