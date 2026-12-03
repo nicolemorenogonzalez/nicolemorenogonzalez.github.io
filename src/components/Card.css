@@ -1,12 +1,11 @@
 /* Stacked cards used by the Research, Experience, Projects and Honors tabs. */
 
-.cards { display: flex; flex-direction: column; gap: 1rem; }
+/* The space above the first card keeps it clear of the tab heading (or its intro sentence) */
+.cards { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.75rem; }
 
 .card {
 	padding: 1.1rem 1.25rem;
 	border: 1px solid var(--line);
-	border-top: 4px solid var(--heading);
-	border-radius: var(--radius);
 	background: var(--surface);
 }
 .card > p:last-child { margin-bottom: 0; }
