@@ -53,14 +53,14 @@ export default {
 			},
 		],
 		answer: <>
-			We used GitHub actions workflows to set up two main CI rules (one for the frontend, one for the
-			backend, the others are lint or just print code coverage). The rules run automatically for PRs to main
-			only when the files they are testing have changed (so the backend tests when anything Supabase related
-			changes and the frontend tests when the app or the Xcode project changes). You can also run these via
-			a' Run Workflow' button in Github Actions. The frontend workflow (which I did) runs on a macOS runner
-			with Xcode, builds the app and then runs the offline tests (screen and service) and outputs some text
-			with the code coverage stats when it's finished. One of the times a workflow caught a failure was
-			backend test run #21 for PR#54 which failed 2 of 172 tests. The second failure (see ss) was in fact a
+			We used GitHub actions workflows to set up two main PR CI rules (one for the frontend, one for the
+			backend, the others are lint or run the tests to measure code coverage). The rules run automatically for
+			PRs to main only when the files they are testing have changed (so the backend tests when anything
+			Supabase related changes and the frontend tests when the app or the Xcode project changes). You can also
+			run these via a' Run Workflow' button in Github Actions. The frontend PRs workflow (which I did) runs on
+			a macOS runner with Xcode, builds the app and then runs the offline tests (unit, screen and service) and
+			outputs some text with the code coverage stats when it's finished. One of the times a workflow caught a
+			failure was backend test run #21 for PR#54 which failed 2 of 172 tests. The second failure (see ss) was in fact a
 			bug as it was saying that the database would accept a chat message consisting of nothing but blank
 			characters (spaces, a newline and a tab) which would have appeared as an empty chat bubble. A fix was
 			therefore added to the database rules to prevent this behaviour which would have been rather annoying.
